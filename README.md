@@ -1,0 +1,1 @@
+This acts as a backup for the 2026 edition of the advent of code
