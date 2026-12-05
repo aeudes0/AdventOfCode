@@ -23,10 +23,7 @@ int64_t ex1(FILE *fptr)
     }
     usable_i = count;
     usable_j = strlen(lines[0]);
-    // int y1 = 0;
-    // int y2 = 0;
     int trees = 0;
-    // Print stored lines
     for (int i = 0; i < usable_i; i++)
     {
         for (int x1 = 0; x1 < usable_j; x1++)
@@ -59,7 +56,6 @@ int64_t ex2(FILE *fptr)
         int x_tree;
         int y_tree;
     } Coord;
-    // Part 1 logic...
     char lines[MAX_LINES][MAX_LEN];
     int count = 0;
 
